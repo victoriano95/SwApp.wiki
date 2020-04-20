@@ -1,1 +1,0 @@
-Documentación de la práctica de Tecnología multimedia
